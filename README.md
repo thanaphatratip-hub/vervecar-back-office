@@ -7,7 +7,7 @@ Production back-office web application for VerveCar, a Bangkok dealership that i
 | **Client** | VerveCar, Bangkok (real business) |
 | **Date** | September – October 2026 |
 | **Team** | 2 members |
-| **My role** | Requirements, proof of concept and most of the application |
+| **My role** | Requirements, proof of concept and application development |
 
 > The source code belongs to the client and is not published. All screenshots use demonstration data. The interface is in Thai.
 
@@ -18,7 +18,7 @@ Before this application, stock checks, sales records and customer documents depe
 ## My contribution
 
 - Gathered and defined the requirements with the managing director, and built the first proof of concept.
-- Built most of the application, including the stock board, the sales workflow, document generation, the finance calculator, reminders and data export.
+- Built the stock board, the sales workflow, document generation, the finance calculator, reminders and data export.
 - Worked on the database schema and the access rules that restrict cost and profit information to the managing director.
 
 ## Features
